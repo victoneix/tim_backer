@@ -12,7 +12,7 @@ switch (state) {
         if(_stop) state = "idle";
         hspd = move_dir * move_spd;
         vspd += grav;
-        vspd = clamp(vspd,-7,7);
+        vspd = clamp(vspd,vspd_min,vspd_max);
         if(_ground){
             move_dir*= -1;
         }
