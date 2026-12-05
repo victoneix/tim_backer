@@ -38,6 +38,7 @@ switch (state) {
     case "dead":
         hspd = 0;
         vspd = 0;
+        sprite_index = spr_player_death;
         if(alarm[1] <= 0) alarm[1] = time;
     break;
 
