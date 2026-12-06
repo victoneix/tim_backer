@@ -20,6 +20,7 @@ switch (state) {
             vspd = -4;
         }
         if(place_meeting(x,y,obj_spiky)) state = "dead";
+        if(instance_place(x+sign(hspd),y+sign(vspd),obj_death_block)) state = "dead";
     break;
     
 	case "walk":
@@ -32,7 +33,7 @@ switch (state) {
         if(_ground){
             move_dir*=-1;
         }
-        if(place_meeting(x,y,obj_spiky)) state = "dead";
+        if(instance_place(x,y,obj_spiky)) state = "dead";
     break;
 
     case "dead":
