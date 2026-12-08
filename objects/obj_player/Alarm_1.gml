@@ -1,5 +1,6 @@
 x = xstart;
 y = ystart;
-state = "walk";
 move_dir = 1;
+state = "walk";
+room_restart();
 sprite_index = spr_player;

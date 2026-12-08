@@ -1,1 +1,1 @@
-state = "walk";
+state = "move";

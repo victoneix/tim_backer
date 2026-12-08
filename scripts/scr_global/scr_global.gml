@@ -1,1 +1,1 @@
-display_set_gui_size(room_width,room_height);
+display_set_gui_size(320,176);
