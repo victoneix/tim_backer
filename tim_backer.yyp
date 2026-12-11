@@ -36,6 +36,7 @@
   "name":"tim_backer",
   "resources":[
     {"id":{"name":"obj_collision","path":"objects/obj_collision/obj_collision.yy",},},
+    {"id":{"name":"obj_cracked_block_pass","path":"objects/obj_cracked_block_pass/obj_cracked_block_pass.yy",},},
     {"id":{"name":"obj_cracked_block","path":"objects/obj_cracked_block/obj_cracked_block.yy",},},
     {"id":{"name":"obj_death_block_switch","path":"objects/obj_death_block_switch/obj_death_block_switch.yy",},},
     {"id":{"name":"obj_death_block","path":"objects/obj_death_block/obj_death_block.yy",},},
