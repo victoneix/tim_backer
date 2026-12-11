@@ -17,16 +17,14 @@ switch (state) {
         var _jump   = place_meeting(x,y+1,obj_collision);
         var _right  = keyboard_check(ord("D"));
         var _left   = keyboard_check(ord("A"));
-        var _up     = keyboard_check(ord("W"));
+        var _up     = keyboard_check_pressed(ord("W"));
         var _stop   = keyboard_check_pressed(vk_space);
         var _move = (_right - _left) != 0;
         if(_stop){ 
             state = "froz";
             vspd = 0;
-            vspd = jump_height;
+            vspd = -2;
         }
-        vspd += grav;
-        vspd = clamp(vspd,vspd_min,vspd_max);
         if(_move){
             move_dir = point_direction(0,0,(_right-_left),0);
             move_spd = approach(move_spd,move_spd_max,acc); 

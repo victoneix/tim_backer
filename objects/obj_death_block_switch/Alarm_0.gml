@@ -1,2 +1,2 @@
-place_p =! place_p;
+coll =! coll;
 alarm[0] = 120;
