@@ -9,7 +9,12 @@ switch (state) {
         hspd = 0;
         move_dir = 0;
         move_spd = 0;
-        //vspd = 0;
+         var _stop   = keyboard_check_pressed(vk_space);
+        if(_stop){ 
+            state = "move";
+            vspd = 0;
+            vspd = jump_height;
+        }
         if(alarm[0] <= 0) alarm[0] = time;
     break
 
@@ -23,7 +28,7 @@ switch (state) {
         if(_stop){ 
             state = "froz";
             vspd = 0;
-            vspd = -2;
+            vspd = jump_height;
         }
         if(_move){
             move_dir = point_direction(0,0,(_right-_left),0);
@@ -36,7 +41,12 @@ switch (state) {
             vspd = jump_height;
         }
         hspd = lengthdir_x(move_spd,move_dir);
-        if(place_meeting(x,y,obj_spiky)) state = "dead";
+        alarm[0] = -1;
+        
+        
+        if(instance_place(x,y,obj_spiky)) state = "dead";
+        var _c = instance_place(x,y+1,obj_cracked_block);
+        if(_c) _c.state = state;
     break;
     
 	case "walk":
@@ -44,7 +54,7 @@ switch (state) {
         var _key   = keyboard_check_pressed(vk_space);
         if(_key){ 
             state = "froz";
-            vspd = -4;
+            vspd = jump_height;
         }
         if(hspd != 0){
             hspd = approach(move_spd,move_spd_max,acc); 
@@ -62,7 +72,6 @@ switch (state) {
         hspd = 0;
         vspd = 0;
         sprite_index = spr_player_death;
-        if(alarm[1] <= 0) alarm[1] = time;
+        if(alarm[1] <= 0) alarm[1] = 60;
     break;
-
 }

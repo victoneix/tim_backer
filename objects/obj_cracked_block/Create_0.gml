@@ -1,1 +1,2 @@
 coll = false;
+state = "idle";

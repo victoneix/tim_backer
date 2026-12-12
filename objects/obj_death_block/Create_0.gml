@@ -1,1 +1,0 @@
-get_steta = 0;
