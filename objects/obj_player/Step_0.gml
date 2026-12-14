@@ -1,8 +1,5 @@
-
+event_inherited();
 if(keyboard_check_pressed(vk_escape)) game_end();
-    
-vspd += grav;
-vspd = clamp(vspd,vspd_min,vspd_max);
 
 switch (state) {
     case "froz":
