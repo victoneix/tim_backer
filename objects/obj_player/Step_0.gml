@@ -22,6 +22,7 @@ switch (state) {
         var _up     = keyboard_check_pressed(ord("W"));
         var _stop   = keyboard_check_pressed(vk_space);
         var _move = (_right - _left) != 0;
+        var _move_h = (_right - _left);
         if(_stop){ 
             state = "froz";
             vspd = 0;
@@ -36,6 +37,14 @@ switch (state) {
         if(_jump && _up){
             vspd = 0;
             vspd = jump_height;
+        }
+        
+        if(_move_h > 0){
+            obj_muga.get_side = true;
+            set_side = true;
+        } else if(_move_h < 0){
+            obj_muga.get_side = false;
+            set_side = false;
         }
         hspd = lengthdir_x(move_spd,move_dir);
         alarm[0] = -1;

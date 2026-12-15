@@ -24,4 +24,3 @@ switch (state) {
     break;
 	
 }
-show_debug_message(alarm[0]);

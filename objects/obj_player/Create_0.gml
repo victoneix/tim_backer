@@ -3,6 +3,7 @@ time = game_get_speed(gamespeed_fps)*6;
 
 jump_height = -3.6;
 move_spd_max = 2;
+set_side = 0;
 
 acc = .2;
 dcc = .2;
